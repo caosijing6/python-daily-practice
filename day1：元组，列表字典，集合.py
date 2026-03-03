@@ -56,3 +56,8 @@ else:
 
 product_list =list(cart.keys())
 print(product_list)
+
+a = '啊'
+b = 'ha'
+print(a + b)
+print(b * 5)
